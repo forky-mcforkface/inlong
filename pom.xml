@@ -203,7 +203,7 @@
         <otel.version>1.45.0</otel.version>
         <otel.alpha.version>1.28.0-alpha</otel.alpha.version>
         <tencentcloud-api.version>3.1.830</tencentcloud-api.version>
-        <otel.java.agent.version>1.28.0</otel.java.agent.version>
+        <otel.java.agent.version>2.28.0</otel.java.agent.version>
         <tencentcloud-cls.api.version>3.1.830</tencentcloud-cls.api.version>
         <tencentcloud-ckafka.api.version>3.1.830</tencentcloud-ckafka.api.version>
         <woodstox-core.version>5.4.0</woodstox-core.version>
